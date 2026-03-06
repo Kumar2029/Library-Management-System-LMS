@@ -1,0 +1,187 @@
+﻿@import url('design-system.css');
+
+/* =============================================================
+   MAIN LAYOUT OVERRIDES (Overriding Bootstrap)
+ ============================================================ */
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.content-wrapper {
+    padding-bottom: 90px;
+    width: 100%;
+}
+
+.header-line {
+    font-weight: 700;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    text-transform: uppercase;
+    color: var(--text-primary);
+    font-size: var(--font-size-xl);
+    letter-spacing: 1px;
+}
+
+.pad-botm {
+    padding-bottom: 30px;
+}
+
+/* =============================================================
+   MODERN NAVBAR & MENU STYLES
+ ============================================================ */
+
+/* Top header section (logo, user info) */
+.navbar {
+    min-height: 80px;
+    margin-bottom: 0px;
+    background-color: var(--bg-secondary);
+    border: none;
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar-inverse .navbar-brand {
+    color: var(--text-primary);
+    font-weight: 700;
+    font-size: var(--font-size-xl);
+    letter-spacing: 1px;
+}
+
+.navbar-inverse .navbar-brand:hover {
+    color: var(--accent-primary);
+}
+
+.right-div {
+    float: right;
+    padding: 20px;
+}
+
+/* Main Navigation Menu (below logo) */
+.menu-section {
+    background-color: var(--bg-tertiary);
+    border-bottom: 4px solid var(--accent-primary);
+    width: 100%;
+}
+
+#menu-top {
+    margin: 0;
+    padding: 0;
+}
+
+#menu-top a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 20px 20px;
+    text-transform: uppercase;
+    transition: all var(--transition-fast);
+    display: inline-block;
+}
+
+#menu-top a:hover {
+    color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+#menu-top li.menu-top-active a {
+    color: white;
+    background-color: var(--accent-primary);
+}
+
+/* Dropdown styling */
+.navbar-nav>li>.dropdown-menu {
+    background-color: var(--bg-secondary);
+    border: var(--glass-border);
+    box-shadow: var(--shadow-lg);
+}
+
+.dropdown-menu>li>a {
+    color: var(--text-secondary);
+    padding: 10px 20px;
+    transition: background var(--transition-fast);
+}
+
+.dropdown-menu>li>a:hover {
+    background-color: var(--bg-primary);
+    color: var(--accent-hover);
+}
+
+.navbar-toggle {
+    background-color: var(--bg-tertiary);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* =============================================================
+   PANELS & CARDS (Bootstrap overrides)
+ ============================================================ */
+.panel {
+    background-color: var(--bg-card);
+    border: var(--glass-border);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-md);
+    backdrop-filter: var(--glass-backdrop-filter);
+    -webkit-backdrop-filter: var(--glass-backdrop-filter);
+    margin-bottom: var(--spacing-xl);
+}
+
+.panel-info>.panel-heading,
+.panel-success>.panel-heading,
+.panel-danger>.panel-heading,
+.panel-warning>.panel-heading,
+.panel-primary>.panel-heading,
+.panel-default>.panel-heading {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 15px 20px;
+    border-top-left-radius: var(--border-radius-lg);
+    border-top-right-radius: var(--border-radius-lg);
+}
+
+/* =============================================================
+   FOOTER SECTION STYLES
+ ============================================================ */
+.footer-section {
+    padding: 30px 50px;
+    color: var(--text-muted);
+    font-size: var(--font-size-sm);
+    background-color: var(--bg-secondary);
+    text-align: right;
+    border-top: 3px solid var(--accent-primary);
+}
+
+.footer-section a {
+    color: var(--accent-hover);
+    transition: color var(--transition-fast);
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+/* =============================================================
+   FORMS & INPUTS (Bootstrap overrides)
+ ============================================================ */
+.form-control {
+    background-color: var(--bg-input);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--text-primary);
+    border-radius: var(--border-radius-md);
+    box-shadow: none;
+    transition: all var(--transition-fast);
+}
+
+.form-control:focus {
+    background-color: rgba(15, 23, 42, 0.8);
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+    color: white;
+}
+
+label {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
